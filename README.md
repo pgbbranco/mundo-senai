@@ -20,4 +20,4 @@ Minha fala abordou AI Slop, o resultado genérico de IA usada sem direção, seu
 ## Aprendizado
 A atividade relacionou decisões de design, experiência do usuário e uso criterioso da IA.
 
-[Voltar ao portfólio](https://pgbbranco.github.io/portfolio/)
+
