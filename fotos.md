@@ -4,18 +4,18 @@ O Grupo 2 apresentou um controlador que permitia aos visitantes mudar a interfac
 
 ## Grupo com o diretor
 
-![Grupo 2 com o diretor da escola em frente ao telão](fotos/grupo-com-diretor.webp)
+<a href="fotos/grupo-com-diretor.webp"><img src="fotos/grupo-com-diretor.webp" alt="Grupo 2 com o diretor da escola em frente ao telão" width="420"></a>
 
 O Grupo 2 posa com o diretor da escola em frente ao telão.
 
 ## Apresentação sobre AI Slop
 
-![Parte do Grupo 2 em frente ao slide sobre AI Slop](fotos/apresentacao-ai-slop.png)
+<a href="fotos/apresentacao-ai-slop.png"><img src="fotos/apresentacao-ai-slop.png" alt="Parte do Grupo 2 em frente ao slide sobre AI Slop" width="420"></a>
 
 O telão mostra o slide que introduz o tema da minha fala sobre AI Slop.
 
 ## Grupo em frente ao telão
 
-![Quatro integrantes do Grupo 2 durante a apresentação](fotos/grupo-no-telao.png)
+<a href="fotos/grupo-no-telao.png"><img src="fotos/grupo-no-telao.png" alt="Quatro integrantes do Grupo 2 durante a apresentação" width="420"></a>
 
 Quatro integrantes do Grupo 2 apresentam o projeto de front-end. Estou à esquerda, de camiseta verde.
