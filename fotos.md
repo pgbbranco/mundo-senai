@@ -1,18 +1,21 @@
-# Fotos do Mundo SENAI
+# Fotos do Mundo SENAI 2026
 
 O Grupo 2 apresentou um controlador que permitia aos visitantes mudar a interface ao vivo. As [capturas da apresentação](docs/prints/) mostram as telas usadas na demonstração.
 
-## Fotos do evento
+## Grupo com o diretor
 
-Aguardando as fotos do estande e do projeto.
+![Grupo 2 com o diretor da escola em frente ao telão](fotos/grupo-com-diretor.webp)
 
-<!-- Depois de adicionar as imagens autorizadas à pasta fotos/, retire os marcadores de comentário abaixo e complete as duas legendas.
+O Grupo 2 posa com o diretor da escola em frente ao telão.
 
-![Estande do Grupo 2](fotos/estande.jpg)
+## Apresentação sobre AI Slop
 
-[O que aparece no estande e o que eu estava fazendo.]
+![Parte do Grupo 2 em frente ao slide sobre AI Slop](fotos/apresentacao-ai-slop.png)
 
-![Projeto de front-end](fotos/projeto.jpg)
+O telão mostra o slide que introduz o tema da minha fala sobre AI Slop.
 
-[O que aparece nesta foto e qual foi minha participação.]
--->
+## Grupo em frente ao telão
+
+![Quatro integrantes do Grupo 2 durante a apresentação](fotos/grupo-no-telao.png)
+
+Quatro integrantes do Grupo 2 apresentam o projeto de front-end. Estou à esquerda, de camiseta verde.
