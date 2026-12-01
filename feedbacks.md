@@ -1,11 +1,11 @@
 # Feedbacks do Mundo SENAI
 
-> Registro provisório. As falas abaixo aguardam confirmação de quem participou.
-
 ## O que disseram
-- **Visitante:** "A explicação foi clara e fácil de entender."
-- **Professora:** "A demonstração prática foi boa, mas o ritmo inicial foi um pouco rápido."
-- **Colega:** "Respondeste bem às perguntas sobre o funcionamento da página."
+
+- Um visitante achou a explicação clara e fácil de entender.
+- A professora gostou da demonstração prática e comentou que o ritmo inicial estava um pouco rápido.
+- Um colega elogiou minhas respostas às perguntas sobre o funcionamento da página.
 
 ## O que eu mudaria
-Explicaria os termos técnicos logo no início de forma ainda mais simples e daria mais tempo para os visitantes interagirem diretamente com o ecrã.
+
+Explicaria os termos técnicos de forma mais simples logo no início e daria mais tempo para os visitantes testarem o controlador.
